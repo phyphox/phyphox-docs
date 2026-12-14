@@ -1,6 +1,6 @@
 # App language -> store listing locale.
 #
-# The app ships 24 languages (../languages.yml). Neither store uses the same
+# The app ships 25 languages (../languages.yml). Neither store uses the same
 # spelling, and neither supports exactly that set, so the mapping has to be
 # written down once rather than guessed in two scripts.
 #
@@ -63,6 +63,11 @@ locales:
   - {app: sr-Latn,  android: sr,     ios: null}
   - {app: ta,       android: ta-IN,  ios: ta-IN}   # no listing on the store yet
   - {app: tr,       android: tr-TR,  ios: tr}
+  # Ukrainian: added 2026-12-14 for 1.3.1. Bare `uk` on both stores as far as
+  # known, not yet confirmed: the rehearsal edit of store_release.py and
+  # appstore_upload.py's check against fastlane's list reject a wrong code
+  # before anything is published.
+  - {app: uk,       android: uk,     ios: uk}      # no listing on the store yet
   - {app: vi,       android: vi,     ios: vi}
   - {app: zh-Hans,  android: zh-CN,  ios: zh-Hans}
   - {app: zh-Hant,  android: zh-TW,  ios: zh-Hant}

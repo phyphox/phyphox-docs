@@ -29,6 +29,10 @@
 # az (Azerbaijani) added 2026-11-19 for 1.3.0 on the maintainer's call:
 # both apps enable it (Android `locales` in app/build.gradle, iOS
 # knownRegions), and the T2 gate failed the 1.3.0 .ipa without it.
+#
+# uk (Ukrainian) added 2026-12-14 for 1.3.1 on the maintainer's call:
+# Android enables it from 1.3.1 (`locales` in app/build.gradle), iOS
+# already lists it in knownRegions.
 
 languages:
   - en
@@ -52,6 +56,7 @@ languages:
   - sr-Latn
   - ta
   - tr
+  - uk
   - vi
   - zh-Hans
   - zh-Hant
